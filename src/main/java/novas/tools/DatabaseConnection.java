@@ -1,0 +1,1 @@
+Created a `DatabaseConnection` class to manage the connection to the MariaDB database.
